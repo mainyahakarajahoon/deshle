@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+/* Leaflet container should not paint its own background — the page provides it */
+.leaflet-container {
+  background: transparent;
+  font: inherit;
+}
+
+.leaflet-container .leaflet-control-attribution {
+  background: rgba(2, 6, 23, 0.6);
+  color: #64748b;
+}
+.leaflet-container .leaflet-control-attribution a {
+  color: #94a3b8;
+}
+
+.leaflet-tooltip.deshle-tooltip {
+  background: #0f172a;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+.leaflet-tooltip.deshle-tooltip::before {
+  display: none;
+}
